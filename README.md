@@ -1,19 +1,13 @@
-# Aman Narang — Portfolio
+# Aman Narang — Personal Workspace
 
-An interactive portfolio for AI/ML developer and full-stack builder Aman Narang. Inspired by Aman’s earlier cyberpunk portfolio, this version turns its boot-up sequence, neon CRT atmosphere, and terminal interactions into a more polished responsive experience, with live GitHub project data and a generative 3D scene.
+An interactive portfolio built as a small desktop environment instead of a scrolling landing page. Open apps, move and stack windows, browse live repository data, explore skill groups, and use the safe in-browser command interpreter.
 
 ## Stack
 
 - React 19 + TypeScript + Vite
-- React Three Fiber + Three.js + Drei for the interactive hero object
-- Canvas-rendered digital rain, animated boot sequence, and typewriter role loop
-- Interactive terminal with commands, optional synthesized key sounds, and a keyboard easter egg
-- Motion-aware styling, prefers-reduced-motion support, and Lucide icons
-- GitHub REST API for live public repository count and featured project stars
-
-### Terminal commands
-
-Open **TERMINAL** or press `~`, then try `help`, `whoami`, `projects`, `stack`, `theme`, or `matrix`. Use `sudo hire aman` for a small easter egg. Sound is off until explicitly enabled.
+- Lucide icons and custom CSS window manager
+- GitHub REST API for live public repositories, descriptions, topics, languages, stars, and update times
+- Local theme and wallpaper preferences
 
 ## Run locally
 
@@ -22,17 +16,18 @@ npm install
 npm run dev
 ```
 
-## Build
+## Apps
 
-```bash
-npm run build
-npm run preview
-```
+- **Projects** — searchable, filterable live GitHub repository explorer
+- **About** — profile, focus areas, and principles
+- **Skill map** — interactive groups and selectable tools
+- **Terminal** — safe browser-only commands (`help`, `whoami`, `projects`, `skills`, `theme`, `wallpaper`, `contact`)
+- **Contact** — email copy and social links
+- **Control room** — switch color themes and wallpapers
+- **World clock** — live IST clock and connection status
+
+Drag windows by their title bars, minimize/maximize/close them, or launch apps from the desktop, dock, or `⌘K` quick launcher. Right-click the desktop for shortcuts. No terminal command runs on the computer.
 
 ## Publish
 
-The Vite build outputs to `dist/` and can be deployed to GitHub Pages, Vercel, or Netlify. The project includes a GitHub Actions workflow for GitHub Pages.
-
-## Content notes
-
-Profile summary and technology list are based on the public GitHub profile README. Featured project descriptions are based on public repository READMEs or repository metadata. The portfolio links to LinkedIn but does not infer employment or education details from an inaccessible profile.
+GitHub Actions builds and deploys the site to GitHub Pages on pushes to `main`.
