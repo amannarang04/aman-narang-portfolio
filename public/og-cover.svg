@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs><radialGradient id="glow"><stop stop-color="#29351b"/><stop offset="1" stop-color="#10110e"/></radialGradient></defs>
-  <rect width="1200" height="630" fill="#10110e"/><rect width="1200" height="630" fill="url(#glow)"/>
+  <defs><radialGradient id="glow"><stop stop-color="#092237"/><stop offset="1" stop-color="#030611"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#030611"/><rect width="1200" height="630" fill="url(#glow)"/>
   <g stroke="#3b3e33" opacity=".55"><path d="M0 125H1200M0 250H1200M0 375H1200M0 500H1200"/><path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/></g>
   <text x="75" y="103" fill="#d9ff70" font-family="monospace" font-size="16" letter-spacing="3">AI / ML  ·  FULL-STACK  ·  PRODUCT</text>
   <text x="70" y="285" fill="#f1f0e9" font-family="Arial,sans-serif" font-size="106" font-weight="700" letter-spacing="-8">Making ideas</text>
-  <text x="70" y="400" fill="#d9ff70" font-family="Georgia,serif" font-size="112" font-style="italic">useful.</text>
+  <text x="70" y="400" fill="#00e5ff" font-family="Georgia,serif" font-size="112" font-style="italic">useful.</text>
   <text x="77" y="530" fill="#98998e" font-family="monospace" font-size="16" letter-spacing="3">AMAN NARANG   /   DEVELOPER &amp; BUILDER</text>
-  <circle cx="1000" cy="315" r="122" fill="#d9ff70" opacity=".95"/><circle cx="1000" cy="315" r="152" fill="none" stroke="#f1f0e9" stroke-width="2" opacity=".7"/><ellipse cx="1000" cy="315" rx="183" ry="85" fill="none" stroke="#8d9aff" stroke-width="2" transform="rotate(-25 1000 315)"/><circle cx="1150" cy="250" r="9" fill="#ff684d"/>
+  <circle cx="1000" cy="315" r="122" fill="#00e5ff" opacity=".95"/><circle cx="1000" cy="315" r="152" fill="none" stroke="#f1f0e9" stroke-width="2" opacity=".7"/><ellipse cx="1000" cy="315" rx="183" ry="85" fill="none" stroke="#b57aff" stroke-width="2" transform="rotate(-25 1000 315)"/><circle cx="1150" cy="250" r="9" fill="#ff2a8b"/>
 </svg>

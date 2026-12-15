@@ -1,13 +1,19 @@
 # Aman Narang — Portfolio
 
-An interactive portfolio for AI/ML developer and full-stack builder Aman Narang. Designed as an editorial dark canvas with expressive type, a small generative 3D scene, live GitHub project metadata, and a keyboard quick-navigation palette.
+An interactive portfolio for AI/ML developer and full-stack builder Aman Narang. Inspired by Aman’s earlier cyberpunk portfolio, this version turns its boot-up sequence, neon CRT atmosphere, and terminal interactions into a more polished responsive experience, with live GitHub project data and a generative 3D scene.
 
 ## Stack
 
 - React 19 + TypeScript + Vite
 - React Three Fiber + Three.js + Drei for the interactive hero object
-- Motion-aware CSS, prefers-reduced-motion support, and Lucide icons
+- Canvas-rendered digital rain, animated boot sequence, and typewriter role loop
+- Interactive terminal with commands, optional synthesized key sounds, and a keyboard easter egg
+- Motion-aware styling, prefers-reduced-motion support, and Lucide icons
 - GitHub REST API for live public repository count and featured project stars
+
+### Terminal commands
+
+Open **TERMINAL** or press `~`, then try `help`, `whoami`, `projects`, `stack`, `theme`, or `matrix`. Use `sudo hire aman` for a small easter egg. Sound is off until explicitly enabled.
 
 ## Run locally
 

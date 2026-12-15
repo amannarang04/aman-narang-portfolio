@@ -23,11 +23,11 @@ function Orb() {
   })
   return <group ref={group}>
     <Float speed={reduce ? 0 : .7} rotationIntensity={reduce ? 0 : .1} floatIntensity={reduce ? 0 : .34}>
-      <mesh><icosahedronGeometry args={[1.2, 5]} /><MeshDistortMaterial color="#d9ff70" roughness={.28} metalness={.18} distort={reduce ? 0 : .28} speed={reduce ? 0 : 1.1} /></mesh>
-      <mesh rotation={[.45, .3, -.35]}><torusGeometry args={[1.58, .012, 8, 180]} /><meshBasicMaterial color="#f4f1e9" transparent opacity={.65} /></mesh>
-      <mesh rotation={[1.1, -.2, .5]}><torusGeometry args={[1.78, .008, 8, 180]} /><meshBasicMaterial color="#91a2ff" transparent opacity={.6} /></mesh>
+      <mesh><icosahedronGeometry args={[1.2, 5]} /><MeshDistortMaterial color="#00e5ff" roughness={.28} metalness={.28} distort={reduce ? 0 : .28} speed={reduce ? 0 : 1.1} /></mesh>
+      <mesh rotation={[.45, .3, -.35]}><torusGeometry args={[1.58, .012, 8, 180]} /><meshBasicMaterial color="#e4f6ff" transparent opacity={.65} /></mesh>
+      <mesh rotation={[1.1, -.2, .5]}><torusGeometry args={[1.78, .008, 8, 180]} /><meshBasicMaterial color="#b57aff" transparent opacity={.7} /></mesh>
       <mesh position={[1.48, .66, .1]}><sphereGeometry args={[.075, 24, 24]} /><meshBasicMaterial color="#ff684d" /></mesh>
-      <mesh position={[-1.45, -.42, .45]}><sphereGeometry args={[.045, 20, 20]} /><meshBasicMaterial color="#d9ff70" /></mesh>
+      <mesh position={[-1.45, -.42, .45]}><sphereGeometry args={[.045, 20, 20]} /><meshBasicMaterial color="#00e5ff" /></mesh>
     </Float>
   </group>
 }
